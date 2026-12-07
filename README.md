@@ -44,17 +44,18 @@
 
 <!-- [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=TScom-dew&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=TScom-dew&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=dark_github)
 --> 
+<!--
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=TScom-dew&rank_icon=percentile&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=TScom-dew&rank_icon=percentile&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)
+-->
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=TScom-dew&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=TScom-dew&show_icons=true&include_all_commits=true&theme=dark_github)
+
 
 ### GitHub Streak
-
 [![GitHub Streak](https://streak-stats.demolab.com/?user=TScom-dew&theme=blueberry-duo)](https://git.io/streak-stats)
 
 
-
 ### Top Languages
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=TScom-dew&layout=donut&langs_count=12&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=TScom-dew&layout=donut&langs_count=12&theme=dark_github)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=TScom-dew&layout=pie&langs_count=5&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=TScom-dew&layout=pie&langs_count=5&theme=dark_github)
 
 
 ### GitHub Activity Graph
