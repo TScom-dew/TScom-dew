@@ -53,12 +53,13 @@
 ### Top Languages
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=TScom-dew&layout=pie&langs_count=5&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=TScom-dew&layout=pie&langs_count=5&theme=dark_github)
 
-
+<!--
 ## GitHub Activity Graph
 
 ![Ashlok's github Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=TScom-dew&theme=github-compact&bg_color=080F2B&color=C2BFB0&radius=7&days=40&point=30E310)
 
 ---
+-->
 ---
 
 <p align="left">
