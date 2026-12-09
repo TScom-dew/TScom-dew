@@ -59,7 +59,7 @@
 
 
 ### GitHub Activity Graph
-[![Ashloh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=TScom-dew&theme=radical)](https://github.com/TScom-dew/github-readme-activity-graph)
+[![Ashlok's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=TScom-dew&theme=radical)](https://github.com/TScom-dew/github-readme-activity-graph)
 
 ---
 ---
